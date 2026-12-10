@@ -21,7 +21,7 @@ MAIL_USER=${MAIL_USER:-ninakougan@northwestern.edu}
 
 # ---- conversion software ------------------------------------------------
 TEMPLE_ENV=${TEMPLE_ENV:-/projects/b1108/software/envs/temple_bids}
-FSL_MODULE=${FSL_MODULE:-fsl}                      # CONFIRM with: module spider fsl
+FSL_MODULE=${FSL_MODULE:-fsl/6.0.7.8}                      # CONFIRM with: module spider fsl
 
 # ---- fMRIPrep -----------------------------------------------------------
 # fMRIPrep 25.2.8 (LTS series). Build once, on a compute node:
